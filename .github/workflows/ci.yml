@@ -40,6 +40,9 @@ jobs:
         run: cargo clippy --all-targets --all-features -- -D warnings
 
   format:
+    permissions:
+      contents: read
+      pull-requests: write
     name: rustfmt
     runs-on: ubuntu-latest
     steps:
